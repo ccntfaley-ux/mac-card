@@ -24,14 +24,15 @@ quantity, footprint name, component name, cost, source
 
 
 This was a USB hub I made specifically to allow me to mod more, use it on older devices, and allow SD card dev. I made everything shown.
+
+### could not build due to lack of current funding
+
 <img width="634" height="457" alt="mac-card-pcb" src="https://github.com/user-attachments/assets/dfa9b697-f144-427d-90d7-378bc29df8b7" />
 
 <img width="439" height="416" alt="mac-card-schematic" src="https://github.com/user-attachments/assets/46125e4f-d8c5-4a8c-a6ef-dcb798781cd6" />
 
 <img width="522" height="685" alt="mac-card-clamp" src="https://github.com/user-attachments/assets/8a6d6ee6-717d-478f-a365-0aed90eba887" />
 
-
-### could not build due to lack of current funding
 
 <img width="513" height="645" alt="mac-card-case" src="https://github.com/user-attachments/assets/7e088cc5-0225-48e9-8e7d-eb5c1f6d01bf" />
 
