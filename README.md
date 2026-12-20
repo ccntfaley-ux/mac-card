@@ -30,6 +30,9 @@ This was a USB hub I made specifically to allow me to mod more, use it on older 
 
 <img width="522" height="685" alt="mac-card-clamp" src="https://github.com/user-attachments/assets/8a6d6ee6-717d-478f-a365-0aed90eba887" />
 
+
+### could not build due to lack of current funding
+
 <img width="513" height="645" alt="mac-card-case" src="https://github.com/user-attachments/assets/7e088cc5-0225-48e9-8e7d-eb5c1f6d01bf" />
 
 
