@@ -25,7 +25,7 @@ quantity, footprint name, component name, cost, source
 
 This was a USB hub I made specifically to allow me to mod more, use it on older devices, and allow SD card dev. I made everything shown.
 
-print settings: 15% infill, tpu or pla, 0.4mm extrusions, 0.2mm layer height
+print settings: 15% infill, tpu or pla, 0.4mm extrusions, 0.2mm layer height, with tree supports
 
 ### could not build due to lack of current funding
 
