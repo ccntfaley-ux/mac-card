@@ -1,0 +1,11 @@
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+1;"C1";"C_0805_2012Metric";1;"10uf";;;
+2;"D1";"D_0201_0603Metric";1;"D";;;
+3;"J1, J2, J3, J4";"USB3_A_Molex_48406-0001_Horizontal_Stacked";4;"USB_A";;;
+4;"J5";"USB_Mini-B_Lumberg_2486_01_Horizontal";1;"USB_B_Mini";;;
+5;"J6";"SD_Card_Device_16mm_SlotDepth";1;"SD_Card_Device";;;
+6;"P1";"USB_C_Receptacle_HRO_TYPE-C-31-M-12";1;"USB_C_Plug_USB2.0";;;
+7;"SW1, SW2, SW3, SW4";"SW_DIP_SPSTx05_Slide_9.78x14.88mm_W7.62mm_P2.54mm";4;"SW_SPDT";;;
+8;"U1";"QSOP-16_3.9x4.9mm_P0.635mm";1;"CH334R";;;
+9;"U2";"XIAO-Generic-Hybrid-14P-2.54-21X17.8MM";1;"MOUDLE-SEEEDUINO-XIAO";;;
+10;"Y1";"Crystal_AT310_D3.0mm_L10.0mm_Horizontal";1;"12mhz";;;
