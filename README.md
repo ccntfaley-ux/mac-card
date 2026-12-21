@@ -27,7 +27,7 @@ This was a USB hub I made specifically to allow me to mod more, use it on older 
 
 print settings: 15% infill, tpu or pla, 0.4mm extrusions, 0.2mm layer height, with tree supports
 
-### could not build due to lack of current funding
+### could not build due to lack of current funding and I used no AI, I will always stay human made
 
 <img width="634" height="457" alt="mac-card-pcb" src="https://github.com/user-attachments/assets/dfa9b697-f144-427d-90d7-378bc29df8b7" />
 
