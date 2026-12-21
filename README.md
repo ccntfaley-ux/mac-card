@@ -22,6 +22,7 @@ quantity, footprint name, component name, cost, source
 
 1;"Crystal_AT310_D3.0mm_L10.0mm_Horizontal" crystal oscillator  $0.54 https://www.digikey.com/en/products/detail/abracon-llc/AB26T-32.768KHZ-6/8543561?gclsrc=aw.ds&gad_source=1&gad_campaignid=19891333197&gclid=Cj0KCQiAlp7ZBhCRARIsANkTOwL96R5xDRJ5Icte138g5lv0-UuLdtOtbFZ23qcaWzepoiHKUVINx9AaAhQwEALw_wcB 
 
+BOM file has extra due to pinheaders being listed
 
 This was a USB hub I made specifically to allow me to mod more, use it on older devices, and allow SD card dev. I made everything shown.
 
